@@ -1,0 +1,17 @@
+{
+  "name": "vg-brain-native-test",
+  "description": "THROWAWAY native-transport test build of VG Brain (type:http, no mcp-remote/Node). Not for the marketplace. Tests whether Cowork connects + OAuth-pops with zero Node.",
+  "author": {
+    "name": "Voyageur Group",
+    "email": "hello@vg-brain.com"
+  },
+  "homepage": "https://vg-brain.com",
+  "license": "UNLICENSED",
+  "keywords": [
+    "knowledge-management",
+    "rbac",
+    "mcp",
+    "oauth",
+    "audit-log"
+  ]
+}

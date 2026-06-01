@@ -1,0 +1,22 @@
+{
+  "name": "vg-brain-test-native",
+  "description": "THROWAWAY local marketplace — native-transport (type:http) test build of VG Brain. Do NOT publish. For verifying zero-Node OAuth connect in Cowork only.",
+  "owner": {
+    "name": "Voyageur Group",
+    "email": "hello@vg-brain.com"
+  },
+  "plugins": [
+    {
+      "name": "vg-brain-native-test",
+      "source": "./plugins/vg-brain-native-test",
+      "description": "Native HTTP-transport test build (no mcp-remote, no Node). Throwaway.",
+      "author": {
+        "name": "Voyageur Group",
+        "email": "hello@vg-brain.com"
+      },
+      "homepage": "https://vg-brain.com",
+      "license": "UNLICENSED",
+      "keywords": ["mcp", "oauth", "native-transport", "test"]
+    }
+  ]
+}

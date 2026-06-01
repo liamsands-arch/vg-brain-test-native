@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "vg-brain": {
+      "type": "http",
+      "url": "https://vg-brain.com/mcp"
+    }
+  }
+}
